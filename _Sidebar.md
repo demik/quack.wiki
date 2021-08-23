@@ -3,4 +3,4 @@
   * [Supported ADB Mouses](https://github.com/demik/quack/wiki/Supported-ADB-Mouses)
   * [Supported Bluetooth Mouses](https://github.com/demik/quack/wiki/Supported-Bluetooth-Mouses)
 * [Troubleshooting](https://github.com/demik/quack/wiki/Troubleshooting)
-* [Thread @ 68kmla](https://68kmla.org/bb/index.php?threads/quack-bluetooth-adb-mouse-dongle-for-the-macintosh-128-512-plus.38777/)
+* [Project thread @ 68kmla](https://68kmla.org/bb/index.php?threads/quack-bluetooth-adb-mouse-dongle-for-the-macintosh-128-512-plus.38777/)
