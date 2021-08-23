@@ -1,0 +1,5 @@
+* [Home](/demik/quack/wiki)
+* [**Getting Started**](https://github.com/demik/quack/wiki/Getting-Started)
+  * [Supported ADB Mouses](https://github.com/demik/quack/wiki/Supported-ADB-Mouses)
+  * [Supported Bluetooth Mouses](https://github.com/demik/quack/wiki/Supported-Bluetooth-Mouses)
+* [Troubleshooting](https://github.com/demik/quack/wiki/Troubleshooting)
