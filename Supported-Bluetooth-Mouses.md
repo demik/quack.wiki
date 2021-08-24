@@ -8,6 +8,7 @@ List of supported and tested models
 |-|-|-|-|-|-|-|-|
 | Apple | Magic Mouse | 2.0 | A1296 | 0x05ac | 0x030d | 0x0306 | (1) |
 | Apple | Magic Mouse 2 | 3.0 | A1657 | 0x004c | 0x0269 | 0x0102 | (+) |
+| HP | Z5000 | 3.0 | A1657 | 0x004c | 0x0269 | 0x200 | |
 
 
 Notes:
@@ -19,7 +20,6 @@ Notes:
 | Brand | Model | BT | P/N | VID | PID | Version | Notes |
 |-|-|-|-|-|-|-|-|
 | Apple | Mighty Mouse | 1.2 | A1197 | 0x05ac | 0x030c | 0x200 | (b) |
-| HP | Z5000 | 3.0 | A1657 | 0x004c | 0x0269 | 0x200 | (p) |
 - (b) Does not support HID BOOT protocol
 - (p) Pairing error
 
