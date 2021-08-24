@@ -5,4 +5,5 @@
 * [Troubleshooting](https://github.com/demik/quack/wiki/Troubleshooting)
 * [Advanced](https://github.com/demik/quack/wiki/Advanced)
   * [Debugging with UART](https://github.com/demik/quack/wiki/Debugging-with-UART)
+  * [External Power Cable](https://github.com/demik/quack/wiki/External-Power-Cable)
 * [Project thread @ 68kmla](https://68kmla.org/bb/index.php?threads/quack-bluetooth-adb-mouse-dongle-for-the-macintosh-128-512-plus.38777/)
