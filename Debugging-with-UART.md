@@ -1,15 +1,10 @@
-
-
-
 ### Pairing process
 
-`I (2921) blue: starting scan on core 0…
+```
 I (15645) blue: scan returned 1 result(s)
 I (15649) blue: found BT PERIPHERAL device: 98:fd:b4:7d:b3:98, RSSI: -41, NAME: HP Bluetooth Mouse Z5000
 W (16153) BT_SDP: process_service_attr_rsp
-
 W (16317) BT_SDP: process_service_attr_rsp
-
 E (16501) BT_HIDH: Report Not Found: 3 mode: REPORT
 BDA:98:fd:b4:7d:b3:98, Status: OK, Connected: YES, Handle: 0, Usage: MOUSE
 Name: , Manufacturer: , Serial Number: 
@@ -29,4 +24,5 @@ I (16569) blue: 26 ff 00 75 08 95 01 81 02 06 bc ff 0a ad bd 75
 I (16577) blue: 08 95 06 81 02 c0 
 I (16581) blue: ---8<------------------------------------------
 I (16589) blue: switching 98:fd:b4:7d:b3:98 (0) to protocol mode boot
-D (16593) blue: MOUSE INPUT BOOT is id 2 size 4 byte(s)`
+D (16593) blue: MOUSE INPUT BOOT is id 2 size 4 byte(s)
+```
