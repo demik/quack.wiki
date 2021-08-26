@@ -6,8 +6,8 @@ You will need an USB to TTL FTDI Adapter with 3.3V support and (optional) the [e
 Most USB to TTL FTDIs adapters should work. IF you are unsure, the DSD TECH SH-U09F is a good option.
 
 ### esptool.py
-The tool needed for flashing ESP32s is called esptool.py and is available [here](https://github.com/espressif/esptool)
-Follow the link below to find installation instructions
+The tool needed for flashing ESP32s is called esptool.py and is available [here](https://github.com/espressif/esptool).
+Follow the link to find installation instructions
 
 ### Flashing
 1. Power off the Quack converter
