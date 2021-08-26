@@ -3,7 +3,7 @@ Your Quack Converter should come with the firmware already installed.
 However, if you are building it from scratch by yourself, or want to update the firmware, there is provision to flash and update the firmware
 
 You will need an USB to TTL FTDI Adapter with 3.3V support and (optional) the [external power cable](https://github.com/demik/quack/wiki/External-Power-Cable).
-Most USB to TTL FTDIs adapters with real FT232 should work. IF you are unsure, the DSD TECH SH-U09F is a good option.
+Most USB to TTL FTDIs adapters should work. IF you are unsure, the DSD TECH SH-U09F is a good option.
 
 ### esptool.py
 The tool needed for flashing ESP32s is called esptool.py and is available [here](https://github.com/espressif/esptool)
