@@ -14,13 +14,13 @@ Follow the link to find installation instructions
 2. Connect the TTL Adapter with only pins GND, RX and TX (do NOT connecter the VCC / +5V / +3.3V)
 3. Put the Quack converter in flash mode (see [here](https://github.com/demik/quack/wiki/Operation-Modes))
 4. Put the release firmware files somewhere (I'm using /tmp in this example)
-5. Execute the esptool.py with the following parameters
+5. Power on the Quack adapter (either with your Mac or the external power cable)
+6. Execute the esptool.py with the following parameters
 
 ```
 esptool.py -p /dev/ttyUSB0 -b 115200 --before=no_reset --after=no_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x8000 /tmp/partition-table.bin 0x1000 /tmp/bootloader.bin 0x10000 /tmp/quack.bin
 ```
 
-6. Power on the Quack adapter (either with your Mac or the external power cable)
 7. The flashing should go like this:
 
 ```
