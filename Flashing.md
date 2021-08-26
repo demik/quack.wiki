@@ -5,6 +5,13 @@ However, if you are building it from scratch by yourself, or want to update the 
 You will need an USB to TTL FTDI Adapter with 3.3V support and (optional) the [external power cable](https://github.com/demik/quack/wiki/External-Power-Cable).
 Most USB to TTL FTDIs adapters should work. IF you are unsure, the DSD TECH SH-U09F is a good option.
 
+The firmware releases are available for download [https://github.com/demik/quack/releases](here). The firmware is split into 3 parts:
+- partition-table.bin
+- bootloader.bin
+- quack.bin
+
+Be sure to grab all files.
+
 ### esptool.py
 The tool needed for flashing ESP32s is called esptool.py and is available [here](https://github.com/espressif/esptool).
 Follow the link to find installation instructions
