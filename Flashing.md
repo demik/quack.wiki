@@ -11,7 +11,7 @@ Follow the link to find installation instructions
 
 ### Flashing
 1. Power off the Quack converter
-2. Connect the TTL Adapter with only pins GND, RX and TX (do NOT connecter the VCC / +5V / +3.3V)
+2. Connect the TTL Adapter with only pins GND, RX and TX (do NOT connect VCC / +5V / +3.3V)
 3. Put the Quack converter in flash mode (see [here](https://github.com/demik/quack/wiki/Operation-Modes))
 4. Put the release firmware files somewhere (I'm using /tmp in this example)
 5. Power on the Quack adapter (either with your Mac or the external power cable)
