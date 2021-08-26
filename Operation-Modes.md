@@ -18,5 +18,5 @@ There is a set of user friendly DIP switches on the board which will allow you t
 | * | * | ON | [Flash mode](https://github.com/demik/quack/wiki/Flashing) |
 
 ### Notes
-- in all modes, the quadrature output is working.
-- the ADB is providing power in Bluetooth to Quadrature mode, but the input is ignored.
+- in all modes, the quadrature output is working
+- the ADB port is providing power in Bluetooth to Quadrature mode, but the input is ignored
