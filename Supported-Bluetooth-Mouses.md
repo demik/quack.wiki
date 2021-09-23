@@ -9,7 +9,7 @@ List of supported and tested models
 | Apple | Magic Mouse | 2.0 | A1296 | 0x05ac | 0x030d | 0x0306 | (1) |
 | Apple | Magic Mouse 2 | 3.0 | A1657 | 0x004c | 0x0269 | 0x0102 | (+) |
 | HP | Z5000 | 3.0 | A1657 | 0x004c | 0x0269 | 0x200 | |
-| Logitech | M336/M337/M535 | 3.0 | A1657 | 0x046d | 0xb016 | 0x1203 | |
+| Logitech | M336/M337/M535 | 3.0 | M-R0053 | 0x046d | 0xb016 | 0x1203 | |
 
 
 Notes:
