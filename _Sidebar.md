@@ -5,6 +5,7 @@
   * [Supported Bluetooth Mouses](https://github.com/demik/quack/wiki/Supported-Bluetooth-Mouses)
 * [Troubleshooting](https://github.com/demik/quack/wiki/Troubleshooting)
 * [Advanced](https://github.com/demik/quack/wiki/Advanced)
+  * [Building your own](https://github.com/demik/quack/wiki/Building-your-own)
   * [Debugging with UART](https://github.com/demik/quack/wiki/Debugging-with-UART)
   * [Flashing](https://github.com/demik/quack/wiki/Flashing)
   * [External Power Cable](https://github.com/demik/quack/wiki/External-Power-Cable)
