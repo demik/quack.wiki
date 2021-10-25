@@ -20,6 +20,7 @@ A few components has been tested with the board, you can fin them on the followi
 | Quadrature | TRU Components | TC-6648084 | |
 
 You also need a 2.5mm 4 pin header and an 3 Position, Off/On, DIP switch.
+If it helps, here is a [Mouser Link](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=000a39343e)
 
 ### Flashing
 Once assembled, the next step is to [flash](https://github.com/demik/quack/wiki/Flashing) the board
