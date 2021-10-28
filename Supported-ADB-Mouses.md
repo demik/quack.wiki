@@ -6,7 +6,7 @@ List of supported and tested models
 
 | Brand | Model | P/N | Notes |
 |-|-|-|-|
-| ALPS | GlidePoint | CWTKGDDCA901 | |
+| ALPS | GlidePoint | CWTKGDDCA901 | Trackpad |
 | Apple | Apple Desktop Bus Mouse | G5431 | |
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
