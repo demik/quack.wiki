@@ -10,6 +10,7 @@ List of supported and tested models
 | Apple | Apple Desktop Bus Mouse | G5431 | |
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
+| MicroSpeed | MacTRAC 2.0 | FUUTB02 | Trackball |
 | Umax | One Button Mouse | 12BMAC-MM01 | |
 
 
