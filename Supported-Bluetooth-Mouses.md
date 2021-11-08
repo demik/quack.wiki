@@ -21,6 +21,7 @@ Notes:
 | Brand | Model | BT | P/N | VID | PID | Version | Notes |
 |-|-|-|-|-|-|-|-|
 | Apple | Mighty Mouse | 1.2 | A1197 | 0x05ac | 0x030c | 0x200 | (b) |
+| Kensington | Expert Mouse Trackball | 3.0 | K72359WW | 0x047d | 0x8019 | 0x0001 | (b) |
 - (b) Does not support HID BOOT protocol
 - (p) Pairing error
 
