@@ -27,4 +27,4 @@ Each LED can have the following state:
 (*) This can happen on the following cases:
 - ADB Bus collision
 - Bluetooth transmission error
-- Invalid Mouse Data (scroll-wheel movement, etc)
+- Invalid Mouse Data (scroll-wheel movement, protocol error, etc)
