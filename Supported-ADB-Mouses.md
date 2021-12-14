@@ -9,6 +9,7 @@ List of supported and tested models
 | ALPS | GlidePoint | CWTKGDDCA901 | Trackpad |
 | Apple | Apple Desktop Bus Mouse | G5431 | |
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
+| Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
 | MicroSpeed | MacTRAC 2.0 | FUUTB02 | Trackball |
 | Umax | One Button Mouse | 12BMAC-MM01 | |
