@@ -22,7 +22,9 @@ Notes:
 |-|-|-|-|-|-|-|-|
 | Apple | Mighty Mouse | 1.2 | A1197 | 0x05ac | 0x030c | 0x200 | (b) |
 | Kensington | Expert Mouse Trackball | 3.0 | K72359WW | 0x047d | 0x8019 | 0x0001 | (b) |
+| Logitech | M650L | BLE | 910-006236 | 0x046D | 0xb02a | RNM16.00_0009 | (l) |
 - (b) Does not support HID BOOT protocol
+- (l) Bluetooth Low Energy only
 - (p) Pairing error
 
 ### Others
