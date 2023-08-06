@@ -9,7 +9,7 @@ List of supported and tested models
 | ALPS | GlidePoint | CWTKGDDCA901 | Trackpad |
 | Apple | Apple Desktop Bus Mouse | G5431 | |
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
-| Costar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball
+| CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball
 | Curtis | MVP Mouse | EMJTB002 | Trackball |
 | Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
