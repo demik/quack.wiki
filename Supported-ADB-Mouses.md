@@ -14,6 +14,7 @@ List of supported and tested models
 | Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
 | MicroSpeed | MacTRAC 2.0 | FUUTB02 | Trackball |
+| Storm | One Button Mouse | 12BMAC-MM01 | |
 | Umax | One Button Mouse | 12BMAC-MM01 | |
 
 
