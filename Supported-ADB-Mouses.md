@@ -11,6 +11,7 @@ List of supported and tested models
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
 | CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball
 | Curtis | MVP Mouse | EMJTB002 | Trackball |
+| Qtronix | Lynx 90 ADB | F2Q4NE90ADB | |
 | Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
 | MicroSpeed | MacTRAC 2.0 | FUUTB02 | Trackball |
