@@ -20,7 +20,9 @@ List of supported and tested models
 
 
 ### Unsupported
-None known
+| Brand | Model | P/N | Notes |
+|-|-|-|-|
+| Kesington | Mouse•in•a•Box | 65206 | Composite |
 
 ### Others
 In theory, any ADB mouse compliant with the ADB spec should work fine. The lightweight ADB Manager in Quack support both 100cpi or 200cpi protocols at default device address $3.
