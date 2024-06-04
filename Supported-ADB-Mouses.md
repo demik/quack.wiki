@@ -12,8 +12,10 @@ List of supported and tested models
 | CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball
 | Curtis | MVP Mouse | EMJTB002 | Trackball |
 | Kesington | Mouse•in•a•Box | 65206 | Composite |
+| Lindy | ADB Mac Mouse | 20594 | |
 | Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
+| MicroQueue | QuePoint | 680-7009-04 | Trackpad |
 | MicroSpeed | MacTRAC 2.0 | FUUTB02 | Trackball |
 | Qtronix | Lynx 90 ADB | F2Q4NE90ADB | |
 | Storm | One Button Mouse | 12BMAC-MM01 | |
@@ -21,8 +23,6 @@ List of supported and tested models
 
 
 ### Unsupported
-| Brand | Model | P/N | Notes |
-|-|-|-|-|
 
 None known
 
