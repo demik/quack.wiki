@@ -11,10 +11,11 @@ List of supported and tested models
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
 | CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball
 | Curtis | MVP Mouse | EMJTB002 | Trackball |
-| Qtronix | Lynx 90 ADB | F2Q4NE90ADB | |
+| Kesington | Mouse•in•a•Box | 65206 | Composite |
 | Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
 | MicroSpeed | MacTRAC 2.0 | FUUTB02 | Trackball |
+| Qtronix | Lynx 90 ADB | F2Q4NE90ADB | |
 | Storm | One Button Mouse | 12BMAC-MM01 | |
 | Umax | One Button Mouse | 12BMAC-MM01 | |
 
@@ -22,7 +23,8 @@ List of supported and tested models
 ### Unsupported
 | Brand | Model | P/N | Notes |
 |-|-|-|-|
-| Kesington | Mouse•in•a•Box | 65206 | Composite device, WIP |
+
+None known
 
 ### Others
 In theory, any ADB mouse compliant with the ADB spec should work fine. The lightweight ADB Manager in Quack support both 100cpi or 200cpi protocols at default device address $3.
