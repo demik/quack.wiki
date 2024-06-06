@@ -1,7 +1,7 @@
 The Quack converter can be used in multiple conversions modes:
 - ADB to Quadrature
 - Bluetooth to Quadrature
-- ADB to Bluetooth LE (experimental, currently only working in Windows 10)
+- ADB to Bluetooth LE (experimental, currently only working in Windows 10 up to firmware v.4.4)
 
 There is a set of user friendly DIP switches on the board which will allow you to choose the correct mode.
 - DIP1 is "ADB Host"
