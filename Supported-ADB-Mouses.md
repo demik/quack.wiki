@@ -36,6 +36,6 @@ A subset of devices who do support mouse emulation (Joystick, Gamepads) do have 
 | Brand | Model | P/N | Notes |
 |-|-|-|-|
 | Gravis | Blackhawk ADB | HYN2014A | Joystick |
-| Microsoft | SideWinder™ 3D Pro Mac | 94231 | Joystick, Mode II only |
+| Microsoft | SideWinder™ 3D Pro Mac | 94231 | Composite, Joystick, Mode II only |
 
 Let me know if something works or not so I can add it to the matrix for other users.
