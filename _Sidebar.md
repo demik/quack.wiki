@@ -10,3 +10,4 @@
   * [Flashing](https://github.com/demik/quack/wiki/Flashing)
   * [External Power Cable](https://github.com/demik/quack/wiki/External-Power-Cable)
 * [Project thread @ 68kmla](https://68kmla.org/bb/index.php?threads/quack-bluetooth-adb-mouse-dongle-for-the-macintosh-128-512-plus.38777/)
+* [Project thread @ tinkerdifferent](https://tinkerdifferent.com/threads/quack-bluetooth-adb-mouse-dongle-for-the-macintosh-128-512-plus-or-apple-lisa.543/)
