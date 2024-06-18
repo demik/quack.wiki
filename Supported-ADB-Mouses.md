@@ -9,7 +9,7 @@ List of supported and tested models
 | ALPS | GlidePoint | CWTKGDDCA901 | Trackpad |
 | Apple | Apple Desktop Bus Mouse | G5431 | |
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
-| Apple | PowerBook 140-180 Trackball assembly | 661-1515 | Trackball |
+| Apple | PowerBook 140-180c Trackball assembly | 661-1515 | Trackball |
 | CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball |
 | Curtis | MVP Mouse | EMJTB002 | Trackball |
 | Kesington | Mouse•in•a•Box | 65206 | Composite |
