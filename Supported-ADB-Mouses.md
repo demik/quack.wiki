@@ -6,19 +6,19 @@ List of supported and tested models
 
 | Brand | Model | P/N | Notes |
 |-|-|-|-|
-| ALPS | GlidePoint | CWTKGDDCA901 | Trackpad |
+| ALPS | GlidePoint | CWTKGDDCA901 | 🖲 |
 | Apple | Apple Desktop Bus Mouse | G5431 | |
 | Apple | Apple Desktop Bus Mouse II | M2706 | |
-| Apple | PowerBook 140-180c Trackball assembly | 661-1515 | Trackball |
-| CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball |
-| Curtis | MVP Mouse | EMJTB002 | Trackball |
-| Kensington | Turbo Mouse | 64100 | Composite |
+| Apple | PowerBook 140-180c Trackball assembly | 661-1515 | 🖲 |
+| CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | 🖲 |
+| Curtis | MVP Mouse | EMJTB002 | 🖲 |
+| Kensington | Turbo Mouse | 64100 | 🖲 Composite |
 | Kensington | Mouse•in•a•Box | 65206 | Composite |
 | Lindy | ADB Mac Mouse | 20594 | |
 | Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
 | MicroQueue | QuePoint | 680-7009-04 | Trackpad |
-| MicroSpeed | MacTRAC 2.0 | FUUTB02 | Trackball |
+| MicroSpeed | MacTRAC 2.0 | FUUTB02 | 🖲 |
 | Qtronix | Lynx 90 ADB | F2Q4NE90ADB | |
 | Storm | One Button Mouse | 12BMAC-MM01 | |
 | Umax | One Button Mouse | 12BMAC-MM01 | |
