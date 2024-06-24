@@ -12,7 +12,8 @@ List of supported and tested models
 | Apple | PowerBook 140-180c Trackball assembly | 661-1515 | Trackball |
 | CoStar | Stringray Trackball Macintosh Version 4.0 | T-AC CST2 | Trackball |
 | Curtis | MVP Mouse | EMJTB002 | Trackball |
-| Kesington | Mouse•in•a•Box | 65206 | Composite |
+| Kensington | Turbo Mouse | 64100 | Composite |
+| Kensington | Mouse•in•a•Box | 65206 | Composite |
 | Lindy | ADB Mac Mouse | 20594 | |
 | Logitech | MouseMan™ Macintosh | M-AH32 | |
 | Macally | One Button Mouse | 12BMAC-MM01 | |
