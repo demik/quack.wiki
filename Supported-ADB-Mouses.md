@@ -19,6 +19,7 @@ List of supported and tested models
 | Macally | One Button Mouse | 12BMAC-MM01 | |
 | MicroQueue | QuePoint | 680-7009-04 | Trackpad |
 | MicroSpeed | MacTRAC 2.0 | FUUTB02 | 🖲 |
+| Mouse Systems | Little Mouse | 403323-001 | |
 | Qtronix | Lynx 90 ADB | F2Q4NE90ADB | |
 | Storm | One Button Mouse | 12BMAC-MM01 | |
 | Umax | One Button Mouse | 12BMAC-MM01 | |
