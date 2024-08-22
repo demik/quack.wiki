@@ -3,6 +3,7 @@
   * [Operation Modes](https://github.com/demik/quack/wiki/Operation-Modes)
   * [Supported ADB Mouses](https://github.com/demik/quack/wiki/Supported-ADB-Mouses)
   * [Supported Bluetooth Mouses](https://github.com/demik/quack/wiki/Supported-Bluetooth-Mouses)
+  * [Supported Wii Remotes](https://github.com/demik/quack/wiki/Supported-Wii-Remotes)
 * [Troubleshooting](https://github.com/demik/quack/wiki/Troubleshooting)
 * [Advanced](https://github.com/demik/quack/wiki/Advanced)
   * [Building your own](https://github.com/demik/quack/wiki/Building-your-own)
