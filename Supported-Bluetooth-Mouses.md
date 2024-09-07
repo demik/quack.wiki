@@ -21,6 +21,7 @@ Notes:
 | Brand | Model | BT | P/N | VID | PID | Version | Notes |
 |-|-|-|-|-|-|-|-|
 | Apple | Mighty Mouse | 1.2 | A1197 | 0x05ac | 0x030c | 0x200 | (b) |
+| ASUS | TUF Gaming M4 | BLE | 90MP02F0 | 0x0B05 | 0x19F5 | 0x020016 | (l) |
 | Kensington | Expert Mouse Trackball | 3.0 | K72359WW | 0x047d | 0x8019 | 0x0001 | (b) |
 | Logitech | M650L | BLE | 910-006236 | 0x046D | 0xb02a | RNM16.00_0009 | (l) |
 - (b) Does not support HID BOOT protocol
@@ -29,6 +30,8 @@ Notes:
 
 ### Others
 In theory, any Bluetooth mouse that is compliant with Bluetooth 2.0 spec and HID BOOT protocol should work out of the box.
-Older devices with a pin code of 0000 may work, but it's hit or miss.
+Older devices with a pin code of 0000 may work, but it's hit or miss. If you know that your device has a pin code, please open an issue with the BDA and pin code of your device
+
+BLE only devices will not work (see above)
 
 Let me know if something works or not so I can add it to the matrix for other users.
