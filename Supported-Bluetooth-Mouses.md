@@ -32,6 +32,6 @@ Notes:
 In theory, any Bluetooth mouse that is compliant with Bluetooth 2.0 spec and HID BOOT protocol should work out of the box.
 Older devices with a pin code of 0000 may work, but it's hit or miss. If you know that your device has a pin code, please open an issue with the BDA and pin code of your device
 
-BLE only devices will not work (see above)
+Modern BLE only or Bluetooth 5.0+ devices will not work (see examples above).
 
 Let me know if something works or not so I can add it to the matrix for other users.
