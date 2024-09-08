@@ -20,6 +20,7 @@ LEDs meaning:
 The following remotes are supported in this mode:
 - Nintendo RVL-CNT-01 (First generation)
 - Nintendo RVL-CNT-01-TR (Wii Motion Plus)
+- PDP Rock Candy (Need a repair every boot, same as with some Wiis)
 
 Others clones may or may not work. Extensions are not supported and should not be plugged in
 
