@@ -20,10 +20,12 @@ Notes:
 
 | Brand | Model | BT | P/N | VID | PID | Version | Notes |
 |-|-|-|-|-|-|-|-|
+| Apple | Wireless Mouse | 1.1 | A1015 | 0x05ac | 0x0309 | 1.1.0 | (e) |
 | Apple | Mighty Mouse | 1.2 | A1197 | 0x05ac | 0x030c | 0x200 | (b) |
 | ASUS | TUF Gaming M4 | BLE | 90MP02F0 | 0x0B05 | 0x19F5 | 0x020016 | (l) |
 | Kensington | Expert Mouse Trackball | 3.0 | K72359WW | 0x047d | 0x8019 | 0x0001 | (b) |
 | Logitech | M650L | BLE | 910-006236 | 0x046D | 0xb02a | RNM16.00_0009 | (l) |
+- (e) bluetooth stack goes kaboom
 - (b) Does not support HID BOOT protocol
 - (l) Bluetooth Low Energy only
 - (p) Pairing error
