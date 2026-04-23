@@ -44,4 +44,4 @@ A subset of devices who do support mouse emulation (Joystick, Gamepads) do have 
 Let me know if something works or not so I can add it to the matrix for other users.
 
 ### USB to ADB Converters
-While daisy chaining converters can sometimes work ([QuokkADB](https://quokkadb.com) is supported with only one USB mouse and the right click set as right click). It's probably easier to do without daisy chaining converters. If you are looking for an USB to Quadrature adapter, take a look at the [SmallyMouse2](https://github.com/simoninns/SmallyMouse2) project
+While daisy chaining converters can sometimes work ([QuokkADB](https://quokkadb.com) is supported with only one USB mouse and the right click set as right click). It's probably better to do avoid daisy chaining converters. If you are looking for an USB to Quadrature adapter, take a look at the [SmallyMouse2](https://github.com/simoninns/SmallyMouse2) project
