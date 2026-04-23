@@ -23,6 +23,7 @@ List of supported and tested models
 | Mouse Systems | ADB Little Mouse | 403323-001 | |
 | Qtronix | Lynx 90 ADB | F2Q4NE90ADB | |
 | Storm | One Button Mouse | 12BMAC-MM01 | |
+| Swann | Mouse | 43A2 | |
 | Umax | One Button Mouse | 12BMAC-MM01 | |
 
 ### Unsupported
